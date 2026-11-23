@@ -93,5 +93,7 @@ window.VERBS = [
   { inf: "jeter", en: "to throw", week: 7, group: "er-spelling", forms: ["jette", "jettes", "jette", "jetons", "jetez", "jettent"],
     ipa: ["ʒə.te", "ʒə ʒɛt", "ty ʒɛt", "il ʒɛt", "nu ʒə.tɔ̃", "vu ʒə.te", "il ʒɛt"] },
   { inf: "préférer", en: "to prefer", week: 7, group: "er-spelling", forms: ["préfère", "préfères", "préfère", "préférons", "préférez", "préfèrent"],
-    ipa: ["pʁe.fe.ʁe", "ʒə pʁe.fɛʁ", "ty pʁe.fɛʁ", "il pʁe.fɛʁ", "nu pʁe.fe.ʁɔ̃", "vu pʁe.fe.ʁe", "il pʁe.fɛʁ"] }
+    ipa: ["pʁe.fe.ʁe", "ʒə pʁe.fɛʁ", "ty pʁe.fɛʁ", "il pʁe.fɛʁ", "nu pʁe.fe.ʁɔ̃", "vu pʁe.fe.ʁe", "il pʁe.fɛʁ"] },
+  { inf: "vivre", en: "to live", week: 8, group: "irregular", forms: ["vis", "vis", "vit", "vivons", "vivez", "vivent"],
+    ipa: ["vivʁ", "ʒə vi", "ty vi", "il vi", "nu vi.vɔ̃", "vu vi.ve", "il viv"] }
 ];

@@ -130,6 +130,9 @@
     "<b>vous avez</b> becomes <i>voo-za-vay</i>: the silent s wakes up only when the next word starts with a vowel. That's liaison.",
     "French has a secret third answer. To say \"yes\" to a negative question, you don't say oui, you say <b>si</b>: Tu ne parles pas français ? <b>Si !</b>",
     "<b>Quel, quelle, quels, quelles</b>: four spellings, one sound (<i>kel</i>). The artist strikes again.",
+    "In France the 24-hour clock is everyday life: your train leaves at <b>dix-sept heures quarante</b>, not \"5:40 PM\".",
+    "The imperative of être is <b>Sois sage !</b> (Be good!). Not a single letter of être survives. The artist was feeling creative that day.",
+    "<b>son frère</b> can mean his brother or her brother. In French, the possessive cares about the thing owned, not the owner.",
     "Nationalities and days of the week are lowercase in French: <b>il est indien, samedi</b>. Countries keep their capitals: <b>l'Inde</b>."
   ];
   function renderHome() {

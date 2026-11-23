@@ -262,7 +262,7 @@ Never "Il est un médecin".` }
     title: "Questions and negation",
     subtitle: "Est-ce que, inversion, ne ... pas, si",
     color: "purple",
-    weeks: [4, 5, 7],
+    weeks: [4, 5, 7, 8],
     boxes: [
       { title: "3 ways to ask a yes/no question", md: `| Style | Tu parles anglais. |
 | --- | --- |
@@ -287,6 +287,13 @@ Speaking casually, French people often drop ne: Je parle pas.` },
 | Tu **ne** parles **pas** anglais ? | **Si**, je parle anglais. | Non, je ne parle pas anglais. |
 
 **Si** = "yes" to a negative question. Answer with the right person: Il a une voiture ? → Oui, **il a** une voiture.` },
+      { title: "Negative questions: 3 styles", md: `| Style | Aren't you Indian? |
+| --- | --- |
+| Voice up | Vous n'êtes pas indien ? |
+| Est-ce que | Est-ce que vous n'êtes pas indien ? |
+| Inversion | **N'êtes-vous pas** indien ? |
+
+Answer: **Si**, je suis indien. / **Non**, je ne suis pas indien.` },
       { title: "Two verbs: ne ... pas", md: `Only the first verb is conjugated; the second stays in the infinitive. ne ... pas goes around the **first** verb.
 
 - Je **ne** peux **pas** manger **de** gâteau.
@@ -355,6 +362,98 @@ All sound the same: **kel**.
     ]
   },
   {
+    id: "imperative",
+    title: "The imperative",
+    subtitle: "Parle ! Finissons ! Vendez ! Lève-toi ! Orders, requests and advice",
+    color: "orange",
+    weeks: [8],
+    boxes: [
+      { title: "How to make it", md: `Only 3 persons: **tu, nous, vous**. Take the present tense and drop the subject.
+
+- tu finis → **Finis !**
+- nous parlons → **Parlons !** (let's speak)
+- vous vendez → **Vendez !**
+
+> **RULE** **-ER verbs** (and aller, ouvrir, offrir) drop the **s** in the tu form: tu parles → **Parle !** tu vas → **Va !**` },
+      { title: "Regular verbs", md: `| | parler | finir | vendre |
+| --- | --- | --- | --- |
+| tu | parle | finis | vends |
+| nous | parlons | finissons | vendons |
+| vous | parlez | finissez | vendez |
+
+Spelling changes stay: **Mangeons ! Commençons ! Achète !**` },
+      { title: "Negative", md: `**ne** + verb + **pas**:
+
+- Ne mange pas ! · N'achetez pas !
+- Ne finissons pas ! · Ne va pas !` },
+      { title: "Irregular imperatives", md: `| | tu | nous | vous |
+| --- | --- | --- | --- |
+| être | sois | soyons | soyez |
+| avoir | aie | ayons | ayez |
+| savoir | sache | sachons | sachez |
+| vouloir | veuille | veuillons | veuillez |
+| aller | va | allons | allez |
+
+**Veuillez** + infinitive = very polite please. **Vas-y !** (the s comes back before y)` },
+      { title: "Reflexive verbs", md: `| | Positive | Negative |
+| --- | --- | --- |
+| tu | Lève-**toi** ! | Ne **te** lève pas ! |
+| nous | Levons-nous ! | Ne nous levons pas ! |
+| vous | Levez-vous ! | Ne vous levez pas ! |
+
+Positive: pronoun **after**, with a hyphen, te → **toi**. Negative: pronoun **before**.` },
+      { title: "With object pronouns", md: `| Positive | Negative |
+| --- | --- |
+| Donne-**la** ! | Ne **la** donne pas ! |
+| Regarde-**le** ! | Ne **le** regarde pas ! |
+| Regarde-**moi** ! | Ne **me** regarde pas ! |
+| Parle-**lui** ! | Ne **lui** parle pas ! |
+| Demande-**leur** ! | Ne **leur** demande rien ! |` }
+    ]
+  },
+  {
+    id: "time",
+    title: "Telling the time",
+    subtitle: "Quelle heure est-il ? Il est...",
+    color: "green",
+    weeks: [8],
+    boxes: [
+      { title: "Asking and answering", md: `- **Quelle heure est-il ?** (casual: Il est quelle heure ?)
+- **Il est** une heure. (singular)
+- Il est deux **heures**. (plural from 2)
+- **midi** = 12:00 · **minuit** = 00:00
+- **À quelle heure ...?** = At what time...?` },
+      { title: "Minutes", md: `| | |
+| --- | --- |
+| 2:10 | deux heures dix |
+| 4:15 | quatre heures **et quart** |
+| 4:30 | quatre heures **et demie** |
+| 3:40 | quatre heures **moins vingt** |
+| 3:45 | quatre heures **moins le quart** |
+| 2:55 | trois heures **moins cinq** |
+
+From :35 on, count back from the next hour with **moins**.` },
+      { title: "AM / PM", md: `12-hour style adds a part of the day:
+
+- 6 AM = six heures **du matin**
+- 3 PM = trois heures **de l'après-midi**
+- 7 PM = sept heures **du soir**` },
+      { title: "24-hour clock (timetables, offices)", md: `| | |
+| --- | --- |
+| 13:00 | treize heures |
+| 15:00 | quinze heures |
+| 16:30 | seize heures **trente** |
+| 19:00 | dix-neuf heures |
+| 21:00 | vingt et **une** heures |
+| 23:10 | vingt-trois heures dix |
+
+With the 24-hour clock, say the minutes as numbers: seize heures trente (not "et demie").` },
+      { title: "Watch out", md: `- heure is feminine: **une** heure, vingt et **une** heures, et dem**ie**.
+- Always **Il est** ... (not "C'est une heure").
+- h = heures in writing: **16h30**.` }
+    ]
+  },
+  {
     id: "places",
     title: "Going to and coming from places",
     subtitle: "à, en, au, aux · de, d', du, des",
@@ -387,9 +486,9 @@ All sound the same: **kel**.
   {
     id: "pronouns-adjectives",
     title: "Pronouns and adjectives",
-    subtitle: "je / moi / me · agreement · nationalities",
+    subtitle: "je / moi / me · possessives · agreement · nationalities",
     color: "blue",
-    weeks: [1, 2, 3, 5, 6],
+    weeks: [1, 2, 3, 5, 6, 8],
     boxes: [
       { title: "The 3 pronoun sets", md: `| Subject | Stressed | Reflexive |
 | --- | --- | --- |
@@ -401,6 +500,18 @@ All sound the same: **kel**.
 | vous | vous | vous |
 | ils | eux | se |
 | elles | elles | se |` },
+      { title: "Possessive adjectives", md: `| | m. | f. | pl. |
+| --- | --- | --- | --- |
+| my | mon | ma | mes |
+| your (tu) | ton | ta | tes |
+| his / her | son | sa | ses |
+| our | notre | notre | nos |
+| your (vous) | votre | votre | vos |
+| their | leur | leur | leurs |
+
+> **RULE** Agree with the **thing owned**: Ravi parle avec **sa** sœur. son / sa = his **or** her.
+
+> **RULE** **mon / ton / son** before a feminine vowel: **mon** amie, **son** école.` },
       { title: "When to use stressed pronouns", md: `1. For emphasis: **Moi**, je m'appelle Ravi.
 2. After a preposition: avec **moi**, sans **toi**, chez **lui**, après **eux**.
 3. After c'est: C'est **moi**.` },

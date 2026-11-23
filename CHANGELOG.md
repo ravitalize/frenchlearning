@@ -3,6 +3,15 @@
 All notable changes to the notes and the website. Newest first.
 Versions follow `MAJOR.MINOR.PATCH`: a new feature or page bumps MINOR, fixes and small content corrections bump PATCH, and a new week of notes is listed under the release that adds it.
 
+## [1.5.0] - 2026-11-23
+
+### Added
+- **Week 8 (Nov 21–22)** notes: possessive adjectives (mon, ma, mes...), vivre, negative questions in 3 styles (including inversion: N'êtes-vous pas indien ?), the imperative (regular and irregular forms, negative, reflexive verbs, object pronouns), and telling the time (12- and 24-hour). 14 new quiz questions.
+- 2 new verbs (vivre, marcher) on the Conjugations page (125 in total); vivre also in the Verb drill.
+- New cheatsheets: **The imperative** and **Telling the time** (12 in total).
+- Possessive adjectives and negative questions added to the existing cheatsheets.
+- Three new fun facts on the homepage.
+
 ## [1.4.1] - 2026-11-14
 
 ### Changed
@@ -80,7 +89,8 @@ Versions follow `MAJOR.MINOR.PATCH`: a new feature or page bumps MINOR, fixes an
 - `build.py` to bundle the notes into `data/notes.js`.
 - README with instructions for adding a new week.
 
-[1.4.1]: https://github.com/ravitalize/frenchlearning/compare/9f9e9c3...main
+[1.5.0]: https://github.com/ravitalize/frenchlearning/compare/6d57d08...main
+[1.4.1]: https://github.com/ravitalize/frenchlearning/compare/9f9e9c3...6d57d08
 [1.4.0]: https://github.com/ravitalize/frenchlearning/compare/0e7d551...9f9e9c3
 [1.3.0]: https://github.com/ravitalize/frenchlearning/compare/61fb085...0e7d551
 [1.2.0]: https://github.com/ravitalize/frenchlearning/compare/68f00af...8c6f591

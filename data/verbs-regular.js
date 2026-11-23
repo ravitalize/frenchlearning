@@ -12,7 +12,7 @@ window.REGULAR_VERBS = {
     ["dessiner", "to draw", "de.sin"], ["détester", "to hate", "de.tɛst"], ["donner", "to give", "dɔn"],
     ["emprunter", "to borrow", "ɑ̃.pʁɛ̃t"], ["étudier", "to study", "e.ty.di"], ["fermer", "to close", "fɛʁm"],
     ["gagner", "to win, to earn", "gaɲ"], ["garder", "to keep", "gaʁd"], ["goûter", "to taste", "gut"],
-    ["jouer", "to play", "ʒu"], ["laver", "to wash", "lav"], ["montrer", "to show", "mɔ̃tʁ"],
+    ["jouer", "to play", "ʒu"], ["laver", "to wash", "lav"], ["marcher", "to walk", "maʁʃ"], ["montrer", "to show", "mɔ̃tʁ"],
     ["oublier", "to forget", "u.bli"], ["penser", "to think", "pɑ̃s"], ["porter", "to wear, to carry", "pɔʁt"],
     ["préparer", "to prepare", "pʁe.paʁ"], ["présenter", "to introduce", "pʁe.zɑ̃t"], ["prêter", "to lend", "pʁɛt"],
     ["refuser", "to refuse", "ʁə.fyz"], ["regarder", "to watch", "ʁə.gaʁd"], ["rencontrer", "to meet", "ʁɑ̃.kɔ̃tʁ"],

@@ -16,7 +16,7 @@
         <span class="bar"></span>
         <span class="t">${esc(s.title)}</span>
         <span class="s">${esc(s.subtitle)}</span>
-        <span class="m">${s.boxes.length} boxes · weeks ${s.weeks.join(", ")}</span>
+        <span class="m">${s.boxes.length} boxes · ${s.weeks.length > 1 ? "weeks" : "week"} ${s.weeks.join(", ")}</span>
       </button>`).join("");
   }
 
@@ -38,7 +38,7 @@
       <div class="sheet-cols">
         ${s.boxes.map((b) => `<section class="sbox"><h4>${esc(b.title)}</h4><div class="sbody">${md(b.md)}</div></section>`).join("")}
       </div>
-      <p class="sheet-foot">Notre cahier de français · from weekend class notes (weeks ${s.weeks.join(", ")})</p>`;
+      <p class="sheet-foot">Notre cahier de français · from weekend class notes (${s.weeks.length > 1 ? "weeks" : "week"} ${s.weeks.join(", ")})</p>`;
     $("sheet-back").addEventListener("click", () => { history.replaceState(null, "", "#sheets"); gallery(); window.scrollTo({ top: 0 }); });
     $("sheet-print").addEventListener("click", () => window.print());
     history.replaceState(null, "", "#sheets/" + s.id);
