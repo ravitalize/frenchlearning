@@ -443,5 +443,69 @@ window.NOTES = [
     "a": "midi = 12:00 (midday); minuit = 00:00 (midnight)."
    }
   ]
+ },
+ {
+  "id": 9,
+  "file": "notes/week-09.md",
+  "title": "Week 9 (Nov 29): vouloir, je voudrais, boire, c'est, partitive articles, on",
+  "markdown": "# Week 9 (Nov 29): vouloir, je voudrais, boire, c'est, partitive articles, on\n\nLessons 9 and 10 covered vouloir and its polite form je voudrais, the verb boire, everything you can put after c'est, the partitive articles (du, de la, de l', des = \"some\"), a summary of all 5 kinds of articles, and on as an everyday way to say \"we\".\n\n## 1. Vouloir (to want) and je voudrais (I would like)\n\n| Subject | vouloir (present) | negative | vouloir (conditional = polite) |\n| --- | --- | --- | --- |\n| je | veux | je ne veux pas | **voudrais** |\n| tu | veux | tu ne veux pas | **voudrais** |\n| il / elle / on | veut | il ne veut pas | **voudrait** |\n| nous | voulons | nous ne voulons pas | **voudrions** |\n| vous | voulez | vous ne voulez pas | **voudriez** |\n| ils / elles | veulent | ils ne veulent pas | **voudraient** |\n\n> **RULE** **Je veux** = I want (direct, can sound demanding). **Je voudrais** = I would like (polite): use it in shops, cafés and offices. Je voudrais un café, s'il vous plaît.\n\n> **RULE** vouloir + noun or + infinitive: Je veux **le livre français**. Je voudrais **apprendre** le français.\n\n## 2. Boire (to drink), irregular\n\n| Subject | boire |\n| --- | --- |\n| je | bois |\n| tu | bois |\n| il / elle / on | boit |\n| nous | **buvons** |\n| vous | **buvez** |\n| ils / elles | **boivent** |\n\n> **WATCH OUT** The stem changes three times: **boi-** (je, tu, il), **buv-** (nous, vous), **boiv-** (ils). Je bois du thé. Nous buvons de l'eau. Ils boivent du café.\n\n## 3. Everything you can put after c'est\n\n> **RULE** **C'est** = ce + est (this is / that is / it is). Plural: **ce sont**. Negative: **ce n'est pas**, **ce ne sont pas**.\n\n| C'est + ... | Examples |\n| --- | --- |\n| a noun with its article | C'est **une** fille. C'est **un** stylo. C'est **le** stylo Parker. C'est **la** voiture Tata. |\n| a stressed pronoun | C'est **moi**. C'est **toi** ? C'est **lui**. C'est **nous**. |\n| a question word (casual) | C'est **qui** ? C'est **où** ? C'est **combien** ? C'est **quoi** ? C'est **comment** ? |\n| a number or a price | C'est **trois**. C'est **cinq euros**. C'est **dix roupies**. |\n| an adjective or adverb | C'est **facile**. C'est **loin**. C'est **grand**. C'est **difficile**. |\n\n> **RULE** After c'est, an adjective stays **masculine singular**, whatever you are talking about: La France ? C'est **beau** ! Les maths ? C'est **difficile**.\n\n> **RULE** **C'est moi qui** ... = It's me who ... The verb after **qui** agrees with the pronoun: C'est **moi** qui **donne** l'argent. C'est **toi** qui **poses** des questions ? C'est **lui** qui **parle** avec toi. C'est **nous** qui **parlons**.\n\n## 4. Partitive articles: du, de la, de l', des (some)\n\n> **RULE** Use a partitive article for an **amount of something you don't count** (some bread, some water, some money). English often leaves \"some\" out; French never leaves the article out.\n\n| Article | Used for | Examples |\n| --- | --- | --- |\n| **du** | masculine singular | du thé, du café, du lait, du riz, du pain, du sucre, du sel, du beurre, du fromage, du miel |\n| **de la** | feminine singular | de la glace, de la confiture, de la farine, de la musique, de la bière |\n| **de l'** | singular before a vowel or silent h | de l'eau, de l'huile, de l'argent |\n| **des** | plural | des bonbons, des pommes, des légumes, des bananes |\n\n- Je bois **du** thé. Tu bois **du** lait. Il mange **du** gâteau.\n- Il achète **de la** confiture. Je mange **de la** glace.\n- Je bois **de l'**eau. Je veux **de l'**argent.\n- Nous mangeons **des** pommes. Tu achètes **des** vêtements.\n\n> **RULE** Abstract things are \"some\" too: **du** travail (work), **du** temps (time), **de la** musique, **de la** santé (health), **de l'**argent.\n\n> **RULE** **un** = one whole countable thing; **du / de la** = some of it. Je mange **un** gâteau (a whole cake) / Je mange **du** gâteau (some cake). C'est **une** glace (an ice cream) / C'est **de la** glace (some ice cream).\n\n## 5. Partitives in the negative\n\n> **RULE** After a negative verb, du / de la / de l' / des become **de** (**d'** before a vowel), just like un / une / des.\n\n| Positive | Negative |\n| --- | --- |\n| Je bois **du** thé. | Je ne bois pas **de** thé. |\n| Je mange **de la** glace. | Je ne mange pas **de** glace. |\n| Je bois **de l'**eau. | Je ne bois pas **d'**eau. |\n| Nous achetons **des** bonbons. | Nous n'achetons pas **de** bonbons. |\n| Ils boivent **du** vin. | Ils ne boivent pas **de** vin. |\n\n> **RULE** **Exception: être.** With c'est / ce sont the article stays: C'est **du** thé → Ce n'est pas **du** thé. C'est **de la** glace → Ce n'est pas **de la** glace. C'est **de l'**eau → Ce n'est pas **de l'**eau. Ce sont **des** bonbons → Ce ne sont pas **des** bonbons.\n\n| Question | Yes | No |\n| --- | --- | --- |\n| Tu manges du chocolat ? | **Oui**, je mange du chocolat. | Non, je ne mange pas de chocolat. |\n| Tu ne manges pas de chocolat ? | **Si**, je mange du chocolat. | Non, je ne mange pas de chocolat. |\n| Tu as de l'huile d'olive ? | Oui, j'ai de l'huile d'olive. | Non, je n'ai pas d'huile d'olive. |\n| Vous achetez des légumes ? | Oui, j'achète des légumes. | Non, je n'achète pas de légumes. |\n\n## 6. The 5 kinds of articles at a glance\n\n| Kind | Forms | Means | In a negative sentence |\n| --- | --- | --- | --- |\n| Indefinite | un, une, des | a, an, (some) | → **de / d'** (except after être) |\n| Partitive | du, de la, de l', des | some | → **de / d'** (except after être) |\n| Definite | le, la, l', les | the | **no change** |\n| Contracted with à | au, à la, à l', aux | to / in / at the | **no change** |\n| Contracted with de | du, de la, de l', des | from / of / about the | **no change** |\n\n> **WATCH OUT** **du** and **des** can be partitive (some) or contracted (from the / of the). The test: do they mean \"some\"? Je mange **du** riz (some rice) → Je ne mange pas **de** riz. Je viens **du** Canada (from the) → Je ne viens pas **du** Canada.\n\n## 7. On = we (in everyday French)\n\n> **RULE** In speech, French people often say **on** instead of nous. On takes the **il / elle** form of the verb.\n\n| nous | on |\n| --- | --- |\n| Nous mangeons du riz. | **On mange** du riz. |\n| Nous achetons des vêtements. | **On achète** des vêtements. |\n| Nous commençons. | **On commence.** |\n| Nous finissons. | **On finit.** |\n| Nous descendons. | **On descend.** |\n| Nous allons à Srikakulam. | **On va** à Srikakulam. |\n| Nous avons une maison. | **On a** une maison. |\n| Nous sommes indiens. | **On est** indiens. |\n\n> **RULE** On can also mean \"people / one / someone\" in general: **On parle français** au Québec (French is spoken in Quebec). Here it has nothing to do with \"we\".\n\n## Keep in mind\n\nEasy slips to avoid:\n\n- **poisson** = fish, **poison** = poison! Je mange **du poisson** (some fish), Je mange **un poisson** (a whole fish).\n- With aimer, adorer, détester, préférer, use **le / la / les**: Il aime **la** glace (not \"de la glace\"). Il n'aime pas **la** confiture.\n- To need = **avoir besoin de**: **J'ai besoin d'eau**. Je n'ai pas besoin d'eau.\n- bière is feminine: **de la** bière (Tu bois de la bière ? Non, je ne bois pas de bière.).\n- Things you count stay countable: Je veux **un** bonbon / **des** bonbons (not \"du bonbon\").\n- d' only before a vowel: pas **de** légumes, pas **d'**eau.\n- Plural of c'est = **Ce sont** (ces is \"these\": ces bonbons).\n- Don't forget pas: Ce n'est **pas** du café.\n- After qui, conjugate the verb: C'est toi qui **demandes** la voiture ? C'est toi qui **achètes** le livre ?\n- nous form: Nous **finissons** → On **finit**.\n- **une glace** = an ice cream (also ice). Spelling check: thé (tea), étudiant, combien, comment, français.",
+  "questions": [
+   {
+    "q": "Conjugate vouloir (present) with je, nous and ils.",
+    "a": "je veux / nous voulons / ils veulent"
+   },
+   {
+    "q": "Say it politely: Je veux un café.",
+    "a": "Je voudrais un café (, s'il vous plaît)."
+   },
+   {
+    "q": "Conjugate boire with je, nous and ils.",
+    "a": "je bois / nous buvons / ils boivent"
+   },
+   {
+    "q": "Fill with du, de la, de l' or des: Je bois ___ thé. Il mange ___ confiture. Tu bois ___ eau. Nous achetons ___ pommes.",
+    "a": "du / de la / de l' / des"
+   },
+   {
+    "q": "Make negative: Je bois du café. / Nous mangeons des bananes. / Je veux de l'argent.",
+    "a": "Je ne bois pas de café. / Nous ne mangeons pas de bananes. / Je ne veux pas d'argent."
+   },
+   {
+    "q": "Make negative: C'est du thé. / Ce sont des bonbons.",
+    "a": "Ce n'est pas du thé. / Ce ne sont pas des bonbons. (être: no change)"
+   },
+   {
+    "q": "un or du? Je mange ___ gâteau (a whole one). Je mange ___ gâteau (some).",
+    "a": "un / du"
+   },
+   {
+    "q": "Answer YES: Tu ne manges pas de chocolat ?",
+    "a": "Si, je mange du chocolat."
+   },
+   {
+    "q": "Translate: \"It's me who pays.\" / \"Is it you who calls me?\"",
+    "a": "C'est moi qui paie. / C'est toi qui m'appelles ?"
+   },
+   {
+    "q": "Fill in: C'est ___ (where)? C'est ___ (how much)? C'est ___ (who)?",
+    "a": "où / combien / qui"
+   },
+   {
+    "q": "Agree the adjective: La France ? C'est (beau).",
+    "a": "C'est beau ! (masculine singular after c'est)"
+   },
+   {
+    "q": "Say with on: Nous allons au cinéma. / Nous sommes étudiants.",
+    "a": "On va au cinéma. / On est étudiants."
+   },
+   {
+    "q": "Partitive or contracted? Je viens du Canada. → negative.",
+    "a": "Contracted (from the), so it stays: Je ne viens pas du Canada."
+   },
+   {
+    "q": "Translate: \"I need water.\"",
+    "a": "J'ai besoin d'eau."
+   }
+  ]
  }
 ];

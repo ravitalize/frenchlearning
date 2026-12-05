@@ -95,5 +95,7 @@ window.VERBS = [
   { inf: "préférer", en: "to prefer", week: 7, group: "er-spelling", forms: ["préfère", "préfères", "préfère", "préférons", "préférez", "préfèrent"],
     ipa: ["pʁe.fe.ʁe", "ʒə pʁe.fɛʁ", "ty pʁe.fɛʁ", "il pʁe.fɛʁ", "nu pʁe.fe.ʁɔ̃", "vu pʁe.fe.ʁe", "il pʁe.fɛʁ"] },
   { inf: "vivre", en: "to live", week: 8, group: "irregular", forms: ["vis", "vis", "vit", "vivons", "vivez", "vivent"],
-    ipa: ["vivʁ", "ʒə vi", "ty vi", "il vi", "nu vi.vɔ̃", "vu vi.ve", "il viv"] }
+    ipa: ["vivʁ", "ʒə vi", "ty vi", "il vi", "nu vi.vɔ̃", "vu vi.ve", "il viv"] },
+  { inf: "boire", en: "to drink", week: 9, group: "irregular", forms: ["bois", "bois", "boit", "buvons", "buvez", "boivent"],
+    ipa: ["bwaʁ", "ʒə bwa", "ty bwa", "il bwa", "nu by.vɔ̃", "vu by.ve", "il bwav"] }
 ];

@@ -133,6 +133,9 @@
     "In France the 24-hour clock is everyday life: your train leaves at <b>dix-sept heures quarante</b>, not \"5:40 PM\".",
     "The imperative of être is <b>Sois sage !</b> (Be good!). Not a single letter of être survives. The artist was feeling creative that day.",
     "<b>son frère</b> can mean his brother or her brother. In French, the possessive cares about the thing owned, not the owner.",
+    "One letter matters: <b>du poisson</b> is some fish, <b>du poison</b> is... poison. Order carefully at the restaurant.",
+    "French people rarely say <b>nous</b> when they chat: <b>on va au cinéma ?</b> means \"shall we go to the cinema?\" with a verb that looks like he/she.",
+    "English says \"I drink water\". French insists on \"some\": <b>je bois de l'eau</b>. No article, no French.",
     "Nationalities and days of the week are lowercase in French: <b>il est indien, samedi</b>. Countries keep their capitals: <b>l'Inde</b>."
   ];
   function renderHome() {

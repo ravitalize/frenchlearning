@@ -133,9 +133,9 @@ nous préférons · vous préférez` },
   {
     id: "irregular",
     title: "Must-know irregular verbs",
-    subtitle: "être, avoir, aller, venir, savoir, faire, prendre, dire, pouvoir, vouloir",
+    subtitle: "être, avoir, aller, venir, savoir, faire, prendre, dire, pouvoir, vouloir, boire",
     color: "red",
-    weeks: [2, 5, 6, 7],
+    weeks: [2, 5, 6, 7, 9],
     boxes: [
       { title: "être (to be)", md: `| | |
 | --- | --- |
@@ -201,6 +201,13 @@ Same: **apprendre** (learn), **comprendre** (understand).` },
 | ils | peuvent | veulent |
 
 Je peux **manger**. Il veut **partir**. Polite: **je voudrais** (I would like).` },
+      { title: "boire (to drink)", md: `| | |
+| --- | --- |
+| je bois | nous **buvons** |
+| tu bois | vous **buvez** |
+| il boit | ils **boivent** |
+
+Polite wish: **je voudrais, tu voudrais, il voudrait, nous voudrions, vous voudriez, ils voudraient**.` },
       { title: "savoir or connaître?", md: `- **savoir**: a fact, or how to do something. Je sais nager. Je sais où il habite.
 - **connaître**: a person or a place. Je connais Ravi. Je connais Paris.
 
@@ -216,9 +223,9 @@ je connais · il conna**î**t · nous connaissons · ils connaissent` },
   {
     id: "articles",
     title: "Articles: a, the, some, of the",
-    subtitle: "un / une / des · le / la / les · de · au / du",
+    subtitle: "un / une / des · le / la / les · du / de la (some) · de · au / du",
     color: "green",
-    weeks: [4, 5, 6],
+    weeks: [4, 5, 6, 9],
     boxes: [
       { title: "The two kinds", md: `| | Masc. | Fem. | Before vowel | Plural |
 | --- | --- | --- | --- | --- |
@@ -226,17 +233,38 @@ je connais · il conna**î**t · nous connaissons · ils connaissent` },
 | the (definite) | le | la | l' | les |
 
 **un / une / des** = any one. **le / la / les** = a specific one (le livre de Ravi, la voiture BMW).` },
-      { title: "In a negative sentence", md: `> **RULE** un / une / des → **de** / **d'** after a negative verb.
+      { title: "Some: partitive articles", md: `For amounts you don't count:
+
+| | |
+| --- | --- |
+| **du** (m.) | du thé, du pain, du riz |
+| **de la** (f.) | de la glace, de la musique |
+| **de l'** (vowel) | de l'eau, de l'argent |
+| **des** (plural) | des pommes, des bonbons |
+
+un gâteau = a (whole) cake · **du** gâteau = some cake` },
+      { title: "In a negative sentence", md: `> **RULE** un / une / des **and** du / de la / de l' → **de** / **d'** after a negative verb.
 
 - J'ai **un** stylo → Je n'ai pas **de** stylo.
 - Nous avons **des** amis → Nous n'avons pas **d'**amis.
 - Il y a **des** livres → Il n'y a pas **de** livres.
+- Je bois **du** thé → Je ne bois pas **de** thé.
 
 > **RULE** le / la / les **never** change: Je n'ai pas **la** voiture noire.` },
       { title: "Exception: être", md: `With être the article stays.
 
 - C'est **un** stylo → Ce n'est pas **un** stylo.
+- C'est **du** thé → Ce n'est pas **du** thé.
 - Ce sont **des** livres → Ce ne sont pas **des** livres.` },
+      { title: "The 5 kinds in the negative", md: `| Kind | Negative |
+| --- | --- |
+| un, une, des | → de / d' |
+| du, de la, de l' (some) | → de / d' |
+| le, la, l', les | no change |
+| au, à la, à l', aux | no change |
+| du, de la, des (from / of the) | no change |
+
+Je mange du riz → pas **de** riz. Je viens du Canada → pas **du** Canada.` },
       { title: "à + article (to, at, in)", md: `| | |
 | --- | --- |
 | à + le = **au** | Je vais au cinéma. |
@@ -359,6 +387,48 @@ All sound the same: **kel**.
 | Où sont les toilettes ? | Where are the toilets? |
 | Qui est-ce ? | Who is it? |
 | Tu viens d'où ? | Where are you from? |` }
+    ]
+  },
+  {
+    id: "cest-on",
+    title: "C'est, ce sont and on",
+    subtitle: "This is, it is, these are · on = we",
+    color: "purple",
+    weeks: [2, 9],
+    boxes: [
+      { title: "C'est + ...", md: `| + | Example |
+| --- | --- |
+| article + noun | C'est **un** stylo. C'est **la** voiture Tata. |
+| stressed pronoun | C'est **moi**. C'est **lui**. |
+| question word | C'est **qui** ? C'est **où** ? C'est **combien** ? C'est **quoi** ? |
+| number / price | C'est **cinq euros**. |
+| adjective / adverb | C'est **facile**. C'est **loin**. |
+
+Plural: **Ce sont** des livres. Negative: **Ce n'est pas**, **Ce ne sont pas**.` },
+      { title: "Adjective after c'est", md: `Always **masculine singular**:
+
+- La France ? C'est **beau** !
+- Les maths ? C'est **difficile**.` },
+      { title: "C'est moi qui ...", md: `The verb after **qui** matches the pronoun:
+
+- C'est **moi** qui **donne**.
+- C'est **toi** qui **poses** la question ?
+- C'est **nous** qui **parlons**.
+- C'est **eux** qui **paient**.` },
+      { title: "C'est or il est?", md: `- **C'est** + article + noun: C'est **un** médecin.
+- **Il est** + job / nationality, no article: Il est médecin. Il est indien.
+- Time: **Il est** trois heures (never c'est).` },
+      { title: "On = we (spoken)", md: `**on** + the **il** form of the verb:
+
+| nous | on |
+| --- | --- |
+| nous mangeons | on mange |
+| nous finissons | on finit |
+| nous allons | on va |
+| nous avons | on a |
+| nous sommes | on est |
+
+Also "people / one": On parle français au Québec.` }
     ]
   },
   {

@@ -3,6 +3,18 @@
 All notable changes to the notes and the website. Newest first.
 Versions follow `MAJOR.MINOR.PATCH`: a new feature or page bumps MINOR, fixes and small content corrections bump PATCH, and a new week of notes is listed under the release that adds it.
 
+## [1.6.0] - 2026-12-05
+
+### Added
+- **Week 9 (Nov 29)** notes: vouloir and the polite je voudrais (conditional), boire, everything that can follow c'est (and c'est moi qui...), partitive articles du / de la / de l' / des and their negative, a table of the 5 kinds of articles in the negative, and on = we. 14 new quiz questions.
+- boire on the Conjugations page (126 verbs) and in the Verb drill.
+- New cheatsheet: **C'est, ce sont and on** (13 in total).
+- Articles cheatsheet: partitive articles and "the 5 kinds in the negative"; Irregular verbs cheatsheet: boire and je voudrais.
+- Three new fun facts on the homepage.
+
+### Fixed
+- The week list on the Notes page now scrolls on its own, so every week stays reachable on smaller screens.
+
 ## [1.5.0] - 2026-11-23
 
 ### Added
@@ -89,7 +101,8 @@ Versions follow `MAJOR.MINOR.PATCH`: a new feature or page bumps MINOR, fixes an
 - `build.py` to bundle the notes into `data/notes.js`.
 - README with instructions for adding a new week.
 
-[1.5.0]: https://github.com/ravitalize/frenchlearning/compare/6d57d08...main
+[1.6.0]: https://github.com/ravitalize/frenchlearning/compare/0f812ab...main
+[1.5.0]: https://github.com/ravitalize/frenchlearning/compare/6d57d08...0f812ab
 [1.4.1]: https://github.com/ravitalize/frenchlearning/compare/9f9e9c3...6d57d08
 [1.4.0]: https://github.com/ravitalize/frenchlearning/compare/0e7d551...9f9e9c3
 [1.3.0]: https://github.com/ravitalize/frenchlearning/compare/61fb085...0e7d551
