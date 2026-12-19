@@ -116,7 +116,8 @@
     { view: "quiz", icon: "✍️", title: "Quiz", fr: "Le quiz", text: "Practice questions from class. Missed ones come back for revenge." },
     { view: "verbs", icon: "🎯", title: "Verb drill", fr: "L'entraînement", text: "Type the right form. Build a streak. Fight the accents." },
     { view: "conj", icon: "📚", title: "Conjugations", fr: "Les conjugaisons", text: "Every verb, every form, with pronunciation in English, हिंदी or తెలుగు." },
-    { view: "sheets", icon: "🗂️", title: "Cheatsheets", fr: "Les antisèches", text: "One-page summaries to print and stick next to your bed." }
+    { view: "sheets", icon: "🗂️", title: "Cheatsheets", fr: "Les antisèches", text: "One-page summaries to print and stick next to your bed." },
+    { view: "exam", icon: "🎤", title: "Exam prep", fr: "L'oral (VIVA)", text: "Model answers, a timer, random questions and the syllabus checklist." }
   ];
   const FACTS = [
     "80 in French is <b>quatre-vingts</b>: \"four twenties\". And 99 is <b>quatre-vingt-dix-neuf</b>: 4 × 20 + 10 + 9. Maths class, but in French.",
@@ -136,7 +137,10 @@
     "One letter matters: <b>du poisson</b> is some fish, <b>du poison</b> is... poison. Order carefully at the restaurant.",
     "French people rarely say <b>nous</b> when they chat: <b>on va au cinéma ?</b> means \"shall we go to the cinema?\" with a verb that looks like he/she.",
     "English says \"I drink water\". French insists on \"some\": <b>je bois de l'eau</b>. No article, no French.",
-    "Nationalities and days of the week are lowercase in French: <b>il est indien, samedi</b>. Countries keep their capitals: <b>l'Inde</b>."
+    "Nationalities and days of the week are lowercase in French: <b>il est indien, samedi</b>. Countries keep their capitals: <b>l'Inde</b>.",
+    "<b>On y va !</b> (Let's go!) is three tiny words: on (we), y (there), va (go). You'll hear it every day in France.",
+    "French hates repeating nouns: <b>Tu regardes la télé ? Oui, je la regarde.</b> The little pronoun jumps in front of the verb.",
+    "<b>mille</b> (1000) never takes an s: deux mille, trois mille. But <b>deux cents</b> does, until another number follows: deux cent un."
   ];
   function renderHome() {
     const q = WEEKS.reduce((n, w) => n + w.questions.length, 0);
@@ -304,6 +308,10 @@
   const stripSubject = (s) => s.replace(/^(je |j'|tu |il |elle |on |nous |vous |ils |elles )/, "");
 
   function verbPool() {
+    if (drill.custom) {
+      const custom = VERBS.filter((v) => drill.custom.list.includes(v.inf));
+      if (custom.length) return custom;
+    }
     const ids = getPicks("verb-weeks");
     const pool = VERBS.filter((v) => ids.includes(v.week));
     return pool.length ? pool : VERBS;
@@ -325,7 +333,7 @@
     drill.answered = false;
     $("verb-subj").textContent = subjectLabel(pick.v, pick.p);
     $("verb-inf").textContent = pick.v.inf;
-    $("verb-en").textContent = `${pick.v.inf} = ${pick.v.en} · week ${pick.v.week}`;
+    $("verb-en").textContent = `${pick.v.inf} = ${pick.v.en} · ` + (pick.v.syllabus ? "syllabus" : `week ${pick.v.week}`);
     $("verb-input").value = "";
     $("verb-feedback").textContent = "";
     $("verb-feedback").className = "feedback";
@@ -375,6 +383,19 @@
     drill.answered = true;
     $("verb-check").textContent = "Next";
   }
+  /* A custom verb list for the drill (used by the Exam prep page). */
+  function clearCustomDrill() {
+    drill.custom = null;
+    $("verb-custom").hidden = true;
+  }
+  window.drillVerbs = (list, label) => {
+    drill.custom = { list, label };
+    $("verb-custom").hidden = false;
+    $("verb-custom-label").textContent = label;
+    go("verbs");
+    nextVerb();
+  };
+  $("verb-custom-clear").addEventListener("click", () => { clearCustomDrill(); nextVerb(); });
   $("verb-check").addEventListener("click", checkVerb);
   $("verb-skip").addEventListener("click", skipVerb);
   $("verb-input").addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); checkVerb(); } });
@@ -382,14 +403,15 @@
   /* ---------- boot ---------- */
   renderWeekList();
   renderPicks("quiz-weeks");
-  renderPicks("verb-weeks", () => nextVerb(), [...new Set(VERBS.map((v) => v.week))]);
+  renderPicks("verb-weeks", () => { clearCustomDrill(); nextVerb(); }, [...new Set(VERBS.map((v) => v.week))]);
   showQuizHistory();
   openWeek(store.get("lastWeek", WEEKS.length ? WEEKS[WEEKS.length - 1].id : 0));
   renderHome();
-  const VIEWS = ["notes", "quiz", "verbs", "conj", "sheets"];
+  const VIEWS = ["notes", "quiz", "verbs", "conj", "sheets", "exam"];
   const fromHash = () => {
-    const v = location.hash.replace("#", "").split("/")[0];
+    const [v, arg] = location.hash.replace("#", "").split("/");
     show(VIEWS.includes(v) ? v : "home");
+    if (v === "notes" && arg && WEEKS.some((w) => w.id === +arg)) openWeek(+arg);
   };
   if (VIEWS.includes(location.hash.replace("#", "").split("/")[0])) fromHash();
   window.addEventListener("hashchange", fromHash);

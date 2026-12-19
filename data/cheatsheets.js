@@ -391,11 +391,20 @@ All sound the same: **kel**.
   },
   {
     id: "cest-on",
-    title: "C'est, ce sont and on",
-    subtitle: "This is, it is, these are · on = we",
+    title: "C'est, qui est-ce, ce sont and on",
+    subtitle: "Qu'est-ce que c'est ? Qui est-ce ? · this is, these are · on = we",
     color: "purple",
-    weeks: [2, 9],
+    weeks: [2, 9, 10],
     boxes: [
+      { title: "What is it? Who is it?", md: `| Question | For | Answer |
+| --- | --- | --- |
+| **Qu'est-ce que c'est ?** | things | C'est **un** cadeau. C'est **une** robe. |
+| **Qui est-ce ?** | people | C'est **mon** ami. C'est **ma** mère. |
+| **Qui c'est ?** / **C'est qui ?** | people (casual) | C'est mon père. |
+
+- quelque chose = something · quelqu'un = someone
+- Plural: **Ce sont** mes amis.
+- With mon / ma / un: **C'est** mon père (not "il est mon père").` },
       { title: "C'est + ...", md: `| + | Example |
 | --- | --- |
 | article + noun | C'est **un** stylo. C'est **la** voiture Tata. |
@@ -429,6 +438,66 @@ Plural: **Ce sont** des livres. Negative: **Ce n'est pas**, **Ce ne sont pas**.`
 | nous sommes | on est |
 
 Also "people / one": On parle français au Québec.` }
+    ]
+  },
+  {
+    id: "object-pronouns",
+    title: "Object pronouns: le, la, les, y, en",
+    subtitle: "Je la regarde. J'y vais. J'en mange. Stop repeating the noun",
+    color: "orange",
+    weeks: [10],
+    boxes: [
+      { title: "Which one?", md: `| Replaces | Pronoun | Example |
+| --- | --- | --- |
+| thing / person right after the verb (COD) | **le, la, l', les** | Je regarde la télé → Je **la** regarde. |
+| me, you, us (COD) | **me, te, nous, vous** | Tu **m'**écoutes ? Je **vous** invite. |
+| à + person (COI) | **lui, leur** | Je parle à Ravi → Je **lui** parle. |
+| a place / à + thing | **y** | Je vais au Japon → J'**y** vais. |
+| du, de la, des + noun / de + place | **en** | Je mange du riz → J'**en** mange. |` },
+      { title: "COD: direct object", md: `Ask **qui ? / quoi ?** after the verb: Je regarde **quoi** ? → la télé.
+
+| | singular | plural |
+| --- | --- | --- |
+| 1st | **me / m'** (me) | **nous** (us) |
+| 2nd | **te / t'** (you) | **vous** (you) |
+| 3rd m. | **le / l'** (him, it) | **les** (them) |
+| 3rd f. | **la / l'** (her, it) | **les** (them) |
+
+Gender and number of the noun: le prof → **le**, la robe → **la**, les photos → **les**.` },
+      { title: "Where does it go?", md: `**Before the verb**, never after it.
+
+| | Example |
+| --- | --- |
+| Positive | Je **la** regarde. J'**y** vais. |
+| Negative | Je **ne la** regarde **pas**. Je **n'y** vais **pas**. |
+| Two verbs | Il va **les** laver. Je veux **le** manger. |
+| Question | Tu **l'**as ? Vous **y** allez ? |
+| Imperative (yes) | Regarde-**la** ! Vas-**y** ! |
+
+je + y = **j'y** · je + en = **j'en** · ne + y = **n'y**` },
+      { title: "Y = there", md: `à / au / en / chez / dans + place → **y**
+
+- Tu vas au Japon ? Oui, j'**y** vais. Non, je **n'y** vais pas.
+- Elle habite en France ? Oui, elle **y** habite.
+- Vous allez chez Ravi ? Oui, on **y** va.
+- Vous n'habitez pas en Inde ? **Si**, j'**y** habite.
+- jouer **au** cricket → J'**y** joue.
+
+**On y va !** = Let's go!` },
+      { title: "En = some, of it", md: `du / de la / de l' / des / pas de + noun → **en**
+
+- Vous mangez du riz ? Oui, j'**en** mange. Non, je **n'en** mange pas.
+- Tu veux du café ? Non, je **n'en** veux pas.
+- Vous avez une voiture ? Oui, j'**en** ai **une**.
+- Vous venez du Japon ? Oui, j'**en** viens.` },
+      { title: "le or en?", md: `> **RULE** **the** thing (le, la, les, mon, ce...) → **le / la / les**. **some / a / any** (du, un, des, pas de) → **en**.
+
+| Question | Answer |
+| --- | --- |
+| Tu manges **le** gâteau ? | Oui, je **le** mange. |
+| Tu manges **du** gâteau ? | Oui, j'**en** mange. |
+| Tu as **mon** stylo ? | Oui, je **l'**ai. |
+| Tu as **un** stylo ? | Oui, j'**en** ai un. |` }
     ]
   },
   {
@@ -528,7 +597,7 @@ With the 24-hour clock, say the minutes as numbers: seize heures trente (not "et
     title: "Going to and coming from places",
     subtitle: "à, en, au, aux · de, d', du, des",
     color: "teal",
-    weeks: [6],
+    weeks: [6, 10],
     boxes: [
       { title: "Cities and countries", md: `| Place | to / in | from |
 | --- | --- | --- |
@@ -550,7 +619,11 @@ With the 24-hour clock, say the minutes as numbers: seize heures trente (not "et
 - **venir de**: Je viens d'Inde.
 - **habiter à / en**: J'habite à Nice, en France.
 - **être à / en**: Je suis au Canada.
-- **chez** + person: Je vais chez Ravi (to Ravi's place).` }
+- **chez** + person: Je vais chez Ravi (to Ravi's place).` },
+      { title: "Don't repeat the place: y and en", md: `- **y** = (to / in) there: Tu vas **à Paris** ? Oui, j'**y** vais.
+- **en** = from there: Tu viens **du Japon** ? Oui, j'**en** viens.
+
+See the **Object pronouns** sheet.` }
     ]
   },
   {
@@ -613,8 +686,8 @@ un **bel** homme, un **nouvel** étudiant.` },
   },
   {
     id: "numbers",
-    title: "Numbers 0–100 and ordinals",
-    subtitle: "Les nombres cardinaux et ordinaux",
+    title: "Numbers 0–1000 and ordinals",
+    subtitle: "Les nombres cardinaux et ordinaux · cent, mille",
     color: "green",
     weeks: [4],
     boxes: [
@@ -631,12 +704,106 @@ un **bel** homme, un **nouvel** étudiant.` },
 - 81: quatre-vingt-un (no et, no s)
 - 70–79 = 60 + 10–19: soixante-quinze = 75
 - 90–99 = 80 + 10–19: quatre-vingt-seize = 96` },
+      { title: "100 to 1000", md: `| | | |
+| --- | --- | --- |
+| 100 cent | 101 cent un | 110 cent dix |
+| 200 deux **cents** | 201 deux **cent** un | 250 deux cent cinquante |
+| 300 trois cents | 480 quatre cent quatre-vingts | 500 cinq cents |
+| 999 neuf cent quatre-vingt-dix-neuf | 1000 **mille** | 2026 deux mille vingt-six |
+
+> **RULE** **cents** takes an s only when nothing follows: deux cent**s**, but deux cent un. **mille** never takes an s: deux mille. No "un" before cent or mille: **cent** euros, **mille** roupies.` },
+      { title: "Prices and phone numbers", md: `- C'est combien ? C'est **trois cent cinquante** roupies.
+- Ça fait **douze euros cinquante** (12,50 €).
+- Phone numbers go in pairs: 06 12 34 56 78 = zéro six, douze, trente-quatre, cinquante-six, soixante-dix-huit.
+- Years: **deux mille vingt-six**. 1999 = mille neuf cent quatre-vingt-dix-neuf.` },
       { title: "Ordinals (1st, 2nd...)", md: `Number + **-ième**: deux → deuxième, trois → troisième.
 
 - 1st = premier / première
 - drop final e: quatre → quatrième
 - cinq → cinquième, neuf → neuvième
 - 21st = vingt et unième, 80th = quatre-vingtième` }
+    ]
+  },
+  {
+    id: "prepositions",
+    title: "Prepositions and describing a picture",
+    subtitle: "dans, sur, sous, devant, à côté de... · Décrivez cette image !",
+    color: "teal",
+    weeks: [6, 10],
+    boxes: [
+      { title: "Where is it?", md: `| French | English | Example |
+| --- | --- | --- |
+| **dans** | in | Le chat est **dans** la boîte. |
+| **sur** | on | Le livre est **sur** la table. |
+| **sous** | under | Le chien est **sous** la table. |
+| **devant** | in front of | La voiture est **devant** la maison. |
+| **derrière** | behind | Le jardin est **derrière** la maison. |
+| **entre** | between | Je suis **entre** Ravi et Rani. |
+| **à côté de** | next to | La banque est **à côté de** la gare. |
+| **en face de** | opposite | Le café est **en face de** l'école. |
+| **près de / loin de** | near / far from | J'habite **près de** la mer. |
+| **au milieu de** | in the middle of | Il y a un arbre **au milieu du** parc. |
+| **à gauche de / à droite de** | left / right of | La fille est **à droite de** sa mère. |` },
+      { title: "de + le = du", md: `Prepositions ending in **de** contract like the articles:
+
+- à côté **du** parc (de + le)
+- près **de la** gare
+- en face **de l'**hôtel
+- loin **des** magasins (de + les)` },
+      { title: "Other everyday prepositions", md: `- **avec** (with): Je vais au cinéma **avec** mon ami.
+- **sans** (without): un café **sans** sucre.
+- **pour** (for): un cadeau **pour** ma mère.
+- **chez** (at / to someone's place): Je dîne **chez** Ravi.
+- **à, en, au, aux** (to, in): à Paris, en France, au Japon.
+- **de** (from, of): Je viens **de** Delhi. Le livre **de** Ravi.` },
+      { title: "Décrivez cette image ! (5 steps)", md: `1. **What is it?** Sur l'image, il y a une famille / deux amis / un marché.
+2. **Where?** Ils sont dans un parc / au restaurant / à la maison.
+3. **Who and what do they look like?** À gauche, il y a un homme. Il est grand. Il porte une chemise bleue.
+4. **What are they doing?** Ils mangent. La fille joue. Le père lit le journal.
+5. **Your opinion.** C'est une belle image. Ils sont contents. J'aime cette image parce que...` },
+      { title: "Picture phrases", md: `- Sur l'image / Sur la photo, il y a...
+- Au premier plan (in front) · Au fond (at the back)
+- À gauche · À droite · Au milieu · En haut · En bas
+- Il porte / Elle porte (wears) + colour: une robe rouge
+- Il fait beau (nice weather) · Il pleut (it's raining)
+- Ils ont l'air heureux (they look happy)` }
+    ]
+  },
+  {
+    id: "viva",
+    title: "VIVA: oral exam survival kit",
+    subtitle: "Monologue starters, dialogue lines and lifesaver phrases",
+    color: "red",
+    weeks: [1, 2, 5, 7, 8, 9, 10],
+    boxes: [
+      { title: "The VIVA in one line", md: `**20 points**: Lecture (reading) **5** · Monologue **7.5** · Dialogues **7.5**, plus 2–3 verbs to conjugate out loud.
+
+Open the **Exam prep** tab for model answers, a timer and a random question picker.` },
+      { title: "Lifesavers", md: `- Pouvez-vous répéter, s'il vous plaît ? (Can you repeat?)
+- Je ne comprends pas. (I don't understand.)
+- Plus lentement, s'il vous plaît. (More slowly.)
+- Comment dit-on ... en français ? (How do you say...?)
+- Euh... / Alors... / Bon... (Um / So / Well: buys time)
+- C'est tout. Merci ! (That's all. Thank you!)` },
+      { title: "Présentez-vous !", md: `Je m'appelle... · J'ai ... ans. · Je suis indien / indienne. · J'habite à ... en Inde. · Je suis ingénieur / étudiant(e). · Je parle hindi, anglais et un peu français. · J'aime... · J'apprends le français parce que...` },
+      { title: "Ma famille · Mon ami(e)", md: `- Dans ma famille, il y a ... personnes.
+- Mon père s'appelle... Il est médecin.
+- Ma mère est... Elle aime...
+- J'ai un frère et une sœur. / Je n'ai pas de frère.
+- Mon ami s'appelle... Il a ... ans. Il est grand et sympa. Nous jouons au cricket ensemble.` },
+      { title: "Ma journée", md: `Le matin, **je me réveille** à 6 h. Je me lève, je prends une douche et je prends le petit-déjeuner. **Ensuite**, je vais au bureau. À midi, je déjeune. **L'après-midi**, je travaille. Le soir, je rentre, je dîne et je regarde la télé. Je me couche à 23 h.
+
+Linking words: d'abord, ensuite, après, puis, enfin.` },
+      { title: "Dialogue lines", md: `| Situation | Key lines |
+| --- | --- |
+| Market | Je voudrais un kilo de tomates. · C'est combien ? · Et avec ça ? · Ça fait 5 euros. |
+| Restaurant | Une table pour deux. · La carte, s'il vous plaît. · Comme plat, je voudrais... · L'addition, s'il vous plaît. |
+| Invitation | Tu es libre samedi ? · Je t'invite à dîner chez moi. · Avec plaisir ! · À quelle heure ? |
+| What / who | Qu'est-ce que c'est ? C'est un livre. · Qui est-ce ? C'est mon frère. |` },
+      { title: "Conjugating out loud", md: `- Say the pronoun every time: **je** suis, **tu** es, **il** est...
+- Liaison with z: nous‿**z**avons, vous‿**z**êtes, ils‿**z**ont, elles‿**z**aiment.
+- ils sont (s) ≠ ils ont (z). ils font, ils vont.
+- -ent is silent: ils parlent = "il parl".` }
     ]
   },
   {

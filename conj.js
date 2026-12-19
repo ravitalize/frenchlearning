@@ -105,7 +105,7 @@
         <span class="en">${esc(v.en)}</span>
       </header>
       ${on ? `<p class="inf-pron">${pron(v.ipa && v.ipa[0])}</p>` : ""}
-      <p class="tags"><span class="badge g-${esc(v.group)}">${esc(GROUPS[v.group] || v.group)}</span><span class="badge wk">Week ${v.week}</span>${taught.has(v.inf) ? "" : '<span class="badge list">from the verb list</span>'}</p>
+      <p class="tags"><span class="badge g-${esc(v.group)}">${esc(GROUPS[v.group] || v.group)}</span>${v.syllabus ? '<span class="badge wk">Syllabus · not in class yet</span>' : `<span class="badge wk">Week ${v.week}</span>`}${taught.has(v.inf) ? "" : '<span class="badge list">from the verb list</span>'}</p>
       <div class="tablewrap"><table><tbody>${rows}</tbody></table></div>
     </article>`;
   }

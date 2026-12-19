@@ -3,6 +3,27 @@
 All notable changes to the notes and the website. Newest first.
 Versions follow `MAJOR.MINOR.PATCH`: a new feature or page bumps MINOR, fixes and small content corrections bump PATCH, and a new week of notes is listed under the release that adds it.
 
+## [1.7.0] - 2026-12-19
+
+### Added
+- **Week 10 (Dec 12)** notes: Qu'est-ce que c'est ? / Qui est-ce ?, direct object pronouns (me, te, le, la, nous, vous, les) in positive, negative and two-verb sentences, y for places, a first look at en, and when to use le or en. 16 new quiz questions (125 in total).
+- **Exam prep** tab for the oral exam (VIVA, 20 points):
+  - The 3 parts and their points, with reading-aloud tips and practice sentences.
+  - Model answers for the 5 monologue topics, a "Draw a topic" button and a 1 / 2 / 3-minute timer.
+  - The 4 dialogues (what / who, market, restaurant, dinner invitation) with a "Hide my lines" mode.
+  - The 13 likely questions with model answers, a random "Ask me a question" button, and the alphabet.
+  - Read-aloud (🔊) for every French line, using the browser's French voice.
+  - The verbs to conjugate out loud, with a "Give me a verb" button and a shortcut to drill them in the Verb drill.
+  - A checklist of the French First Junior syllabus, showing what the notes cover, with links to the weeks and cheatsheets. Ticks are saved in your browser.
+- 7 syllabus verbs not taught in class yet (voir, revenir, décrire, mettre, devoir, s'asseoir, se réveiller) on the Conjugations page (133 verbs), marked "Syllabus".
+- New cheatsheets: **Object pronouns: le, la, les, y, en**, **Prepositions and describing a picture**, and **VIVA: oral exam survival kit** (16 in total).
+- Links to a week's notes, for example `#notes/10`.
+- Three new fun facts on the homepage, and an Exam prep card.
+
+### Changed
+- Numbers cheatsheet now goes up to 1000 (cent, cents, mille, prices, years).
+- C'est cheatsheet: new box for Qu'est-ce que c'est ? / Qui est-ce ?. Places cheatsheet: y and en.
+
 ## [1.6.0] - 2026-12-05
 
 ### Added
@@ -101,7 +122,8 @@ Versions follow `MAJOR.MINOR.PATCH`: a new feature or page bumps MINOR, fixes an
 - `build.py` to bundle the notes into `data/notes.js`.
 - README with instructions for adding a new week.
 
-[1.6.0]: https://github.com/ravitalize/frenchlearning/compare/0f812ab...main
+[1.7.0]: https://github.com/ravitalize/frenchlearning/compare/5268377...main
+[1.6.0]: https://github.com/ravitalize/frenchlearning/compare/0f812ab...5268377
 [1.5.0]: https://github.com/ravitalize/frenchlearning/compare/6d57d08...0f812ab
 [1.4.1]: https://github.com/ravitalize/frenchlearning/compare/9f9e9c3...6d57d08
 [1.4.0]: https://github.com/ravitalize/frenchlearning/compare/0e7d551...9f9e9c3

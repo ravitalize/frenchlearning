@@ -26,6 +26,7 @@
       <button role="tab" data-view="verbs">Verb drill</button>
       <button role="tab" data-view="conj">Conjugations</button>
       <button role="tab" data-view="sheets">Cheatsheets</button>
+      <button role="tab" data-view="exam">Exam prep</button>
     </nav>
   </header>
 
@@ -116,6 +117,7 @@
       <div class="paper narrow">
         <h2>Conjugation drill (présent)</h2>
         <p>Type the verb form. Pronouns are optional: "je parle" and "parle" both count.</p>
+        <p class="custom-drill" id="verb-custom" hidden>Practising: <b id="verb-custom-label"></b> <button class="btn ghost small" id="verb-custom-clear">Back to the week list</button></p>
         <div class="weekpicks" id="verb-weeks"></div>
         <div class="drill">
           <p class="meta"><span id="verb-en"></span></p>
@@ -161,11 +163,15 @@
         <div id="sheet-view" hidden></div>
       </div>
     </section>
+    <!-- EXAM PREP -->
+    <section id="view-exam" class="view">
+      <div class="paper exam-paper" id="exam-page"></div>
+    </section>
   </main>
 
   <footer class="foot">
     <p>Made from my weekend class notes. Spotted a mistake? <a href="https://github.com/ravitalize/frenchlearning/issues">Open an issue on GitHub</a>.<br>
-    Version 1.6.0 · <a href="https://github.com/ravitalize/frenchlearning/blob/main/CHANGELOG.md">What's new</a></p>
+    Version 1.7.0 · <a href="https://github.com/ravitalize/frenchlearning/blob/main/CHANGELOG.md">What's new</a></p>
   </footer>
 
   <script src="data/notes.js"></script>
@@ -176,5 +182,7 @@
   <script src="app.js"></script>
   <script src="conj.js"></script>
   <script src="sheets.js"></script>
+  <script src="data/exam.js"></script>
+  <script src="exam.js"></script>
 </body>
 </html>

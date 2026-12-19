@@ -507,5 +507,77 @@ window.NOTES = [
     "a": "J'ai besoin d'eau."
    }
   ]
+ },
+ {
+  "id": 10,
+  "file": "notes/week-10.md",
+  "title": "Week 10 (Dec 12): Qu'est-ce que c'est / Qui est-ce, object pronouns, y and en",
+  "markdown": "# Week 10 (Dec 12): Qu'est-ce que c'est / Qui est-ce, object pronouns, y and en\n\nThis class covered how to ask \"what is it?\" and \"who is it?\", then how to stop repeating nouns by replacing them with a small word before the verb: the direct object pronouns (**le, la, les**...), **y** for places, and a first look at **en** for \"some\".\n\n## 1. Qu'est-ce que c'est ? and Qui est-ce ?\n\n> **RULE** **Qu'est-ce que** = what (for **things**). **Qui** = who (for **people**).\n\n| Question | Means | Answer |\n| --- | --- | --- |\n| **Qu'est-ce que c'est ?** | What is it? / What is this? | C'est **un** stylo. C'est **une** robe. C'est **un** cadeau. C'est **quelque chose**. |\n| **Qui est-ce ?** | Who is it? / Who is this? | C'est **mon** ami. C'est **ma** mère. C'est **un** prof. |\n| **Qui c'est ?** (casual) | Who's that? | C'est mon père. |\n| **C'est qui ?** (very casual) | Who's that? | C'est mon oncle. |\n\n> **RULE** The answer always starts with **C'est** + a word like un, une, le, la, mon, ma: **C'est mon père** (not \"Il est mon père\"). For plural things or people: **Ce sont** mes amis.\n\n- quelque chose = something (Qu'est-ce que c'est ? C'est quelque chose.)\n- quelqu'un = someone (Qui est-ce ? C'est quelqu'un.)\n\n## 2. The 4 kinds of object words at a glance\n\n| Kind | Words | Replaces |\n| --- | --- | --- |\n| **COD** (direct object) | me / m', te / t', le / l', la / l', nous, vous, les | a person or thing **right after the verb** (no preposition) |\n| **COI** (indirect object) | me, te, **lui**, nous, vous, **leur** | **à + a person** (parler à, téléphoner à, demander à) |\n| **Y** | y | a **place**, or **à + a thing** |\n| **EN** | en | **du, de la, de l', des** + noun, a **quantity**, or **de + a place** |\n\nThis week is mostly about the **COD**, **y**, and a first look at **en**. COI (lui, leur) comes later.\n\n## 3. Direct object pronouns (COD)\n\n> **RULE** To find the COD, ask **qui ?** or **quoi ?** after the verb. Je regarde **quoi** ? → **la télé**. La télé is the COD, so: Je **la** regarde (I'm watching it).\n\n| Pronoun | English |\n| --- | --- |\n| **me / m'** | me |\n| **te / t'** | you (tu) |\n| **le / l'** | him / it (masculine) |\n| **la / l'** | her / it (feminine) |\n| **nous** | us |\n| **vous** | you (vous, or more than one) |\n| **les** | them (people or things) |\n\n> **RULE** Pick le, la or les from the **gender and number** of the noun it replaces: le professeur → **le**, la télé → **la**, les photos → **les**. Before a vowel or silent h: **l'**, **m'**, **t'** (je **l'**achète, tu **m'**écoutes).\n\n> **RULE** The pronoun goes **before the verb**, not after it as in English. Je regarde la télé → Je **la** regarde.\n\n| Normal sentence | With a COD | English |\n| --- | --- | --- |\n| Je regarde **la télé**. | Je **la** regarde. | I'm watching it. |\n| Je mange **le riz**. | Je **le** mange. | I eat it. |\n| J'ai **le stylo bleu**. | Je **l'**ai. | I have it. |\n| J'achète **le stylo Parker**. | Je **l'**achète. | I'm buying it. |\n| J'achète **les stylos rouges**. | Je **les** achète. | I'm buying them. |\n| Ils ont **les maisons**. | Ils **les** ont. | They have them. |\n| Il achète **la robe**. | Il **l'**achète. | He's buying it. |\n| Je parle **la langue française**. | Je **la** parle. | I speak it. |\n| J'écoute **le professeur**. | Je **l'**écoute. | I'm listening to him. |\n| Nous invitons **Marie et toi**. | Nous **vous** invitons. | We're inviting you. |\n\n### People: me, te, nous, vous\n\n| | Example |\n| --- | --- |\n| me | Tu **m'**écoutes ? (Are you listening to me?) |\n| te | Oui, je **t'**écoute. |\n| nous | Vous **nous** écoutez ? |\n| vous | Oui, nous **vous** écoutons. Je **vous** aime. |\n\nWith **déranger** (to disturb):\n\n- Tu **me** déranges. (You're disturbing me.)\n- Je **te** dérange ? (Am I disturbing you?)\n- Je **le** dérange. / Je **la** dérange. / Je **les** dérange.\n- Il **nous** dérange. / Je **vous** dérange ?\n\n## 4. COD in the negative and with two verbs\n\n> **RULE** Negative: **ne + pronoun + verb + pas**. The pronoun stays glued to the verb: Je **ne la** regarde **pas**. Je **ne l'**ai **pas**. Ils **ne les** ont **pas**.\n\n| Question | Oui | Non |\n| --- | --- | --- |\n| Vous regardez la télé ? | Oui, je **la** regarde. | Non, je **ne la** regarde **pas**. |\n| Vous mangez le riz ? | Oui, je **le** mange. | Non, je **ne le** mange **pas**. |\n| Vous avez le stylo bleu ? | Oui, je **l'**ai. | Non, je **ne l'**ai **pas**. |\n| Il achète les stylos ? | Oui, il **les** achète. | Non, il **ne les** achète **pas**. |\n| Il donne la robe ? | Oui, il **la** donne. | Non, il **ne la** donne **pas**. |\n\n> **RULE** With two verbs (aller, vouloir, pouvoir + infinitive), the pronoun goes before the **infinitive**, the verb it belongs to: Il va **les** laver. Je veux **le** manger. Tu peux **m'**aider ?\n\n> **RULE** Le can also replace a whole idea: Vous voulez vous coucher ? Oui, nous **le** voulons.\n\n## 5. Y = there (places and à + thing)\n\n> **RULE** **Y** replaces **à / au / en / chez / dans + a place**. It means \"there\". Like the COD, it goes **before the verb**. Y is not a COD or COI: it's called a *pronom adverbial*.\n\n| Question | Oui | Non |\n| --- | --- | --- |\n| Tu vas **au Japon** ? | Oui, j'**y** vais. | Non, je **n'y** vais **pas**. |\n| Vous allez **à Hyderabad** ? | Oui, j'**y** vais. | Non, je **n'y** vais pas. |\n| Vous mangez **au restaurant** ? | Oui, j'**y** mange. | Non, je **n'y** mange pas. |\n| Elle habite **au village** ? | Oui, elle **y** habite. | Non, elle **n'y** habite pas. |\n| Il habite **en France** ? | Oui, il **y** habite. | Non, il **n'y** habite pas. |\n| Vous habitez **au Canada** ? | Oui, nous **y** habitons. | Non, nous **n'y** habitons pas. |\n| Vous allez **chez votre ami** ? | Oui, nous **y** allons. / Oui, on **y** va. | Non, on **n'y** va pas. |\n| Vous êtes **chez moi** ? | Oui, nous **y** sommes. / Oui, on **y** est. | |\n| Vous allez **à l'hôpital** ? | Oui, j'**y** vais. | Non, je **n'y** vais pas. |\n\n> **WATCH OUT** je + y = **j'y** (j'y vais, j'y habite, j'y suis). ne + y = **n'y** (je n'y vais pas).\n\n> **RULE** Negative questions → answer **si**: Vous n'habitez pas au Japon ? **Si**, j'y habite. Vous n'allez pas à l'hôtel ? **Si**, j'y vais.\n\n- Il est au Japon. → Il **y** est. (He's there.)\n- Je suis à Hyderabad. → J'**y** suis.\n- **On y va ?** = Shall we go (there)? / Let's go! You'll hear this everywhere in France.\n\n## 6. En = some, of it (first look)\n\n> **RULE** **En** replaces **du / de la / de l' / des + noun** (some), and **de + a place** (from there). It also goes before the verb.\n\n| Question | Oui | Non |\n| --- | --- | --- |\n| Vous mangez **du riz** ? | Oui, j'**en** mange. | Non, je **n'en** mange pas. |\n| Tu veux **du café** ? | Oui, j'**en** veux. | Non, je **n'en** veux pas. |\n| Vous venez **du Japon** ? | Oui, j'**en** viens. | Non, je **n'en** viens pas. |\n\n> **RULE** Le / la / les for **the** thing; en for **some** of it. Tu manges **le** gâteau ? (that cake) → Je **le** mange. Tu manges **du** gâteau ? (some cake) → J'**en** mange.\n\n## 7. Quick summary\n\n- COD: **me, te, le, la, nous, vous, les** → the thing or person right after the verb.\n- COI: **me, te, lui, nous, vous, leur** → à + a person.\n- Y: a place, or à + a thing.\n- EN: du, de la, de l', des, a quantity, or de + a place.\n- All of them go **before the verb**: Je **la** regarde. J'**y** vais. J'**en** mange. Je **ne l'**ai **pas**.\n\n## Keep in mind\n\nEasy slips to avoid:\n\n- People with mon / ma / un: **C'est** mon père, **C'est** ma mère (not \"Il est mon père\").\n- Conjugate the verb: Vous **mangez** un gâteau ? **Mangez**-vous le riz ? Tu me **déranges**. Ils **ont** les maisons.\n- jouer **au** cricket (jouer à + sport), so the pronoun is **y**: Vous jouez au cricket ? Oui, j'**y** joue.\n- With **un, une, des** or **pas de**, French usually uses **en**: Vous avez une voiture ? Oui, j'**en** ai une. Non, je n'**en** ai pas. Il achète des stylos ? Oui, il **en** achète. Use le / la / les for a specific one: Vous avez **ma** voiture ? Oui, je **l'**ai.\n- Same after pas de: Non, je ne veux pas de café → Non, je **n'en** veux pas. Thomas ne prend pas de porto → Il **n'en** prend pas.\n- demander takes **à + person**, so it uses lui / leur: Il **me** demande **de l'argent** (some money). Il **lui** demande de l'argent. Il **leur** demande de l'argent. Il ne me demande pas **d'**argent.\n- Vous appelez Raju ? (Are you calling Raju?) → Oui, je **l'**appelle. But Vous vous appelez Raju ? (Is your name Raju?) → Oui, je m'appelle Raju.\n- Y replaces the place, so don't say it twice: Si, nous **y** allons (not \"nous y allons au Canada\").\n- je + y = **j'y**: J'y suis. J'y déjeune. With le and y together, le comes first: Je **l'y** mange (rare; simpler: J'**y** dîne).\n- y is not a COD: label it \"y (place)\".\n- A city takes plain **à**: Il habite **à** Hyderabad (or dans la ville de Hyderabad).\n- Spelling check: **achète** (j'achète, il achète), **restaurant**, **mère**, **père**, **dérange** (in English: disturb), Parker, le **Japon**.",
+  "questions": [
+   {
+    "q": "Ask \"What is it?\" and answer \"It's a present.\"",
+    "a": "Qu'est-ce que c'est ? C'est un cadeau."
+   },
+   {
+    "q": "Ask \"Who is it?\" (3 ways) and answer \"It's my mother.\"",
+    "a": "Qui est-ce ? / Qui c'est ? / C'est qui ? → C'est ma mère."
+   },
+   {
+    "q": "Replace the noun with a pronoun: Je regarde la télé.",
+    "a": "Je la regarde."
+   },
+   {
+    "q": "Replace the noun: J'achète les stylos rouges.",
+    "a": "Je les achète."
+   },
+   {
+    "q": "Replace the noun: Il écoute le professeur.",
+    "a": "Il l'écoute."
+   },
+   {
+    "q": "Answer with a pronoun, yes and no: Vous avez le stylo bleu ?",
+    "a": "Oui, je l'ai. / Non, je ne l'ai pas."
+   },
+   {
+    "q": "Translate: \"You're disturbing me.\" / \"Am I disturbing you?\" (vous)",
+    "a": "Vous me dérangez. / Je vous dérange ?"
+   },
+   {
+    "q": "Put the pronoun in the right place: Il va laver les assiettes.",
+    "a": "Il va les laver."
+   },
+   {
+    "q": "Answer with y, yes and no: Tu vas au Japon ?",
+    "a": "Oui, j'y vais. / Non, je n'y vais pas."
+   },
+   {
+    "q": "Answer YES with y: Vous n'habitez pas en Inde ?",
+    "a": "Si, j'y habite. (or Si, nous y habitons.)"
+   },
+   {
+    "q": "Replace with y: Je suis à Hyderabad.",
+    "a": "J'y suis."
+   },
+   {
+    "q": "Answer with en, yes and no: Vous mangez du riz ?",
+    "a": "Oui, j'en mange. / Non, je n'en mange pas."
+   },
+   {
+    "q": "le or en? Tu manges le gâteau ? Oui, je ___ mange. / Tu manges du gâteau ? Oui, j'___ mange.",
+    "a": "le / en"
+   },
+   {
+    "q": "Answer with en: Vous venez du Canada ? (yes)",
+    "a": "Oui, j'en viens."
+   },
+   {
+    "q": "Fix it: Il est mon père.",
+    "a": "C'est mon père."
+   },
+   {
+    "q": "Answer with a pronoun: Vous jouez au cricket ? (yes)",
+    "a": "Oui, j'y joue."
+   }
+  ]
  }
 ];

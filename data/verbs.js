@@ -97,5 +97,20 @@ window.VERBS = [
   { inf: "vivre", en: "to live", week: 8, group: "irregular", forms: ["vis", "vis", "vit", "vivons", "vivez", "vivent"],
     ipa: ["vivʁ", "ʒə vi", "ty vi", "il vi", "nu vi.vɔ̃", "vu vi.ve", "il viv"] },
   { inf: "boire", en: "to drink", week: 9, group: "irregular", forms: ["bois", "bois", "boit", "buvons", "buvez", "boivent"],
-    ipa: ["bwaʁ", "ʒə bwa", "ty bwa", "il bwa", "nu by.vɔ̃", "vu by.ve", "il bwav"] }
+    ipa: ["bwaʁ", "ʒə bwa", "ty bwa", "il bwa", "nu by.vɔ̃", "vu by.ve", "il bwav"] },
+  // Syllabus verbs not yet taught in class (week 0 = from the Junior syllabus).
+  { inf: "voir", en: "to see", week: 0, syllabus: true, group: "irregular", forms: ["vois", "vois", "voit", "voyons", "voyez", "voient"],
+    ipa: ["vwaʁ", "ʒə vwa", "ty vwa", "il vwa", "nu vwa.jɔ̃", "vu vwa.je", "il vwa"] },
+  { inf: "revenir", en: "to come back", week: 0, syllabus: true, group: "irregular", forms: ["reviens", "reviens", "revient", "revenons", "revenez", "reviennent"],
+    ipa: ["ʁə.və.niʁ", "ʒə ʁə.vjɛ̃", "ty ʁə.vjɛ̃", "il ʁə.vjɛ̃", "nu ʁə.və.nɔ̃", "vu ʁə.və.ne", "il ʁə.vjɛn"] },
+  { inf: "décrire", en: "to describe", week: 0, syllabus: true, group: "irregular", forms: ["décris", "décris", "décrit", "décrivons", "décrivez", "décrivent"],
+    ipa: ["de.kʁiʁ", "ʒə de.kʁi", "ty de.kʁi", "il de.kʁi", "nu de.kʁi.vɔ̃", "vu de.kʁi.ve", "il de.kʁiv"] },
+  { inf: "mettre", en: "to put, to put on", week: 0, syllabus: true, group: "irregular", forms: ["mets", "mets", "met", "mettons", "mettez", "mettent"],
+    ipa: ["mɛtʁ", "ʒə mɛ", "ty mɛ", "il mɛ", "nu mɛ.tɔ̃", "vu mɛ.te", "il mɛt"] },
+  { inf: "devoir", en: "to have to, must", week: 0, syllabus: true, group: "irregular", forms: ["dois", "dois", "doit", "devons", "devez", "doivent"],
+    ipa: ["də.vwaʁ", "ʒə dwa", "ty dwa", "il dwa", "nu də.vɔ̃", "vu də.ve", "il dwav"] },
+  { inf: "s'asseoir", en: "to sit down", week: 0, syllabus: true, group: "reflexive", forms: ["m'assieds|m'assois", "t'assieds|t'assois", "s'assied|s'assoit", "nous asseyons|nous assoyons", "vous asseyez|vous assoyez", "s'asseyent|s'assoient"],
+    ipa: ["sa.swaʁ", "ʒə ma.sje", "ty ta.sje", "il sa.sje", "nu nu.za.sɛ.jɔ̃", "vu vu.za.sɛ.je", "il sa.sɛj"] },
+  { inf: "se réveiller", en: "to wake up", week: 0, syllabus: true, group: "reflexive", forms: ["me réveille", "te réveilles", "se réveille", "nous réveillons", "vous réveillez", "se réveillent"],
+    ipa: ["sə ʁe.ve.je", "ʒə mə ʁe.vɛj", "ty tə ʁe.vɛj", "il sə ʁe.vɛj", "nu nu ʁe.ve.jɔ̃", "vu vu ʁe.ve.je", "il sə ʁe.vɛj"] }
 ];
