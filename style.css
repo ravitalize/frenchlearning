@@ -241,7 +241,13 @@ textarea:focus, input[type=text]:focus { outline: none; border-color: var(--blue
 .c-purple { --sc: #6a4bc4; --sc-soft: #eeeafb; }
 .c-orange { --sc: #c86b12; --sc-soft: #fdf0e1; }
 .c-teal { --sc: #12808a; --sc-soft: #e0f3f4; }
-.sheet-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; margin-top: 12px; }
+.sheet-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; margin-top: 12px; }
+.gal-head { margin-top: 26px; }
+.gal-head:first-child { margin-top: 8px; }
+.gal-head h3 { margin: 0; font-family: var(--hand); font-size: 30px; color: var(--ink); }
+.gal-head p { margin: 2px 0 8px; color: var(--ink-soft); }
+.exam-grid .sheet-tile { border-width: 2px; border-color: #c9d6f2; background: #fbfcff; }
+.pack-page + .pack-page { margin-top: 28px; padding-top: 22px; border-top: 2px dashed #d3dbea; }
 .sheet-tile {
   position: relative; overflow: hidden; text-align: left; cursor: pointer;
   display: flex; flex-direction: column; gap: 4px; padding: 18px 16px 14px;
@@ -265,9 +271,9 @@ textarea:focus, input[type=text]:focus { outline: none; border-color: var(--blue
 .sbody p { margin: 6px 0; }
 .sbody ul, .sbody ol { margin: 6px 0; padding-left: 18px; }
 .sbody .tablewrap { margin: 6px 0; }
-.sbody table { font-size: 13.5px; }
+.sbody table { font-size: 13px; }
 .sbody th { background: var(--sc-soft); }
-.sbody th, .sbody td { padding: 4px 7px; }
+.sbody th, .sbody td { padding: 4px 5px; }
 .sbody .box { margin: 6px 0; padding: 6px 8px; font-size: 13.5px; }
 .sbody .box .tag { font-size: 16px; }
 .sbody strong { color: var(--sc); }
@@ -276,6 +282,9 @@ textarea:focus, input[type=text]:focus { outline: none; border-color: var(--blue
 @media print {
   @page { size: A4 landscape; margin: 10mm; }
   .sheet-actions, #sheets-intro { display: none !important; }
+  .pack-page { break-after: page; }
+  .pack-page + .pack-page { margin-top: 0; padding-top: 0; border-top: 0; }
+  .pack-page:last-child { break-after: auto; }
   #view-sheets.active { display: block; }
   .sheet-cols { columns: 4; column-gap: 8px; }
   .sbox { border-width: 1px; margin-bottom: 8px; }

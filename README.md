@@ -14,7 +14,7 @@ Weekly French class notes (A1–A2), cleaned up into study notes, with a practic
 
 - **Conjugations**: every verb from class, plus the syllabus verbs (133 so far) with all its present-tense forms, searchable and filterable by group. Switch on **Pronunciation help** to see how each form sounds, written in **English, Hindi (हिंदी) or Telugu (తెలుగు)** letters. Sounds that don't exist in that language are highlighted and explained.
 
-- **Cheatsheets**: one-page summaries (verb groups and endings, spelling-change verbs, irregular verbs, articles, questions and negation, question words, c'est and qui est-ce, object pronouns, the imperative, telling the time, places, pronouns and adjectives, numbers to 1000, prepositions and describing a picture, the oral exam, basics). Each prints on one A4 page or saves as a PDF.
+- **Cheatsheets**: a **Final exam revision** set of 7 cross-week sheets (revision map, all key verbs in one table, negation, word order of little words, verbs + à / de, agreement, top mistakes) that also prints as one pack, plus one-page topic summaries (verb groups and endings, spelling-change verbs, irregular verbs, articles, questions and negation, question words, c'est and qui est-ce, object pronouns, the imperative, telling the time, places, pronouns and adjectives, numbers to 1000, prepositions and describing a picture, the oral exam, basics). Each prints on one A4 page or saves as a PDF.
 
 - **Exam prep**: everything for the oral exam (VIVA): model answers for the monologue topics with a timer, the dialogues with a "hide my lines" mode, likely questions with a random picker, read-aloud in French, the verbs to conjugate out loud, and a checklist of the French First Junior syllabus.
 

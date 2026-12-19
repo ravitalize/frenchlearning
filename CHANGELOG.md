@@ -3,6 +3,23 @@
 All notable changes to the notes and the website. Newest first.
 Versions follow `MAJOR.MINOR.PATCH`: a new feature or page bumps MINOR, fixes and small content corrections bump PATCH, and a new week of notes is listed under the release that adds it.
 
+## [1.8.0] - 2026-12-19
+
+### Added
+- **Final exam revision** section at the top of the Cheatsheets tab, with 7 new cross-week cheatsheets covering weeks 1–10:
+  - **Revision map**: the one rule per topic you must know, week by week.
+  - **All the key verbs in one table**: the 3-form trick, the big 4 irregulars, 15 more irregular verbs, the regular groups and the 6 syllabus verbs not yet in class.
+  - **Negation: every pattern**: articles, être, two verbs, pronouns, the imperative, negative questions, personne / rien (plus jamais / plus).
+  - **Where does the little word go?**: me, le, lui, y, en in positive, negative, two-verb, imperative and inversion sentences.
+  - **Verbs + à, de or nothing**: which verbs take which small word, and which pronoun follows.
+  - **Agreement: gender and number everywhere**: articles, adjectives, possessives, quel, jobs, tricky cases and gender clues.
+  - **Top mistakes to avoid**: "say this, not that" tables from all 10 weeks.
+- **Printable exam pack**: one button opens all 7 revision sheets together, ready to print or save as a single 7-page PDF (`#sheets/exam-pack`).
+
+### Changed
+- Cheatsheet tables are slightly more compact so long verb forms fit.
+- Cheatsheets gallery is split into "Final exam revision" and "Topic cheatsheets".
+
 ## [1.7.0] - 2026-12-19
 
 ### Added
@@ -122,7 +139,8 @@ Versions follow `MAJOR.MINOR.PATCH`: a new feature or page bumps MINOR, fixes an
 - `build.py` to bundle the notes into `data/notes.js`.
 - README with instructions for adding a new week.
 
-[1.7.0]: https://github.com/ravitalize/frenchlearning/compare/5268377...main
+[1.8.0]: https://github.com/ravitalize/frenchlearning/compare/98429b3...main
+[1.7.0]: https://github.com/ravitalize/frenchlearning/compare/5268377...98429b3
 [1.6.0]: https://github.com/ravitalize/frenchlearning/compare/0f812ab...5268377
 [1.5.0]: https://github.com/ravitalize/frenchlearning/compare/6d57d08...0f812ab
 [1.4.1]: https://github.com/ravitalize/frenchlearning/compare/9f9e9c3...6d57d08
