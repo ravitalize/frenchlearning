@@ -3,6 +3,11 @@
 All notable changes to the notes and the website. Newest first.
 Versions follow `MAJOR.MINOR.PATCH`: a new feature or page bumps MINOR, fixes and small content corrections bump PATCH, and a new week of notes is listed under the release that adds it.
 
+## [1.9.0] - 2026-12-19
+
+### Added
+- New cheatsheet: **Countries, nationalities and languages** (24 in total). The 4 rules (agreement, small letter, no article, languages are masculine), feminine patterns, a table of 20 countries with il / elle, a rule for naming languages, how to say where you're from, when to use le with a language, and common traps.
+
 ## [1.8.0] - 2026-12-19
 
 ### Added
@@ -139,7 +144,8 @@ Versions follow `MAJOR.MINOR.PATCH`: a new feature or page bumps MINOR, fixes an
 - `build.py` to bundle the notes into `data/notes.js`.
 - README with instructions for adding a new week.
 
-[1.8.0]: https://github.com/ravitalize/frenchlearning/compare/98429b3...main
+[1.9.0]: https://github.com/ravitalize/frenchlearning/compare/fc64a26...main
+[1.8.0]: https://github.com/ravitalize/frenchlearning/compare/98429b3...fc64a26
 [1.7.0]: https://github.com/ravitalize/frenchlearning/compare/5268377...98429b3
 [1.6.0]: https://github.com/ravitalize/frenchlearning/compare/0f812ab...5268377
 [1.5.0]: https://github.com/ravitalize/frenchlearning/compare/6d57d08...0f812ab

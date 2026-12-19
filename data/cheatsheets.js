@@ -627,6 +627,67 @@ See the **Object pronouns** sheet.` }
     ]
   },
   {
+    id: "nationalities",
+    title: "Countries, nationalities and languages",
+    subtitle: "Je suis indien(ne) · Je viens d'Inde · Je parle hindi",
+    color: "teal",
+    weeks: [2, 5, 6],
+    boxes: [
+      { title: "4 rules", md: `1. A nationality is an **adjective**: it agrees (indien, indienne, indiens, indiennes).
+2. It takes a **small letter**: il est **f**rançais. The country takes a capital: la **F**rance.
+3. **No article** after il est / je suis: Je suis indien (not "un indien").
+4. A language is **masculine** and lowercase: **le** français, **l'**anglais.` },
+      { title: "Feminine patterns", md: `| Pattern | m. | f. |
+| --- | --- | --- |
+| + e | français, allemand | français**e**, allemand**e** |
+| -ien → -ienne | indien, canadien | indi**enne**, canadi**enne** |
+| ends in -e: same | belge, suisse, russe | belge, suisse, russe |
+| irregular | grec, turc | grec**que**, tur**que** |
+
+Plural: + **s** (indiens, indiennes). Ends in -s: no change in m. pl. (ils sont français). Mixed group → masculine: Ravi et Rani sont **indiens**.` },
+      { title: "Countries and nationalities", md: `| Country | il | elle |
+| --- | --- | --- |
+| **l'**Inde (f) | indien | indienne |
+| **la** France | français | française |
+| **la** Belgique | belge | belge |
+| **la** Suisse | suisse | suisse |
+| **le** Canada | canadien | canadienne |
+| **le** Luxembourg | luxembourgeois | luxembourgeoise |
+| **l'**Angleterre (f) | anglais | anglaise |
+| **les** États-Unis | américain | américaine |
+| **l'**Allemagne (f) | allemand | allemande |
+| **l'**Italie (f) | italien | italienne |
+| **l'**Espagne (f) | espagnol | espagnole |
+| **le** Portugal | portugais | portugaise |
+| **le** Mexique | mexicain | mexicaine |
+| **le** Maroc | marocain | marocaine |
+| **la** Chine | chinois | chinoise |
+| **le** Japon | japonais | japonaise |
+| **la** Russie | russe | russe |
+| **la** Grèce | grec | grecque |
+| **la** Turquie | turc | turque |
+| **les** Pays-Bas | néerlandais | néerlandaise |` },
+      { title: "Languages", md: `> **RULE** The language is usually the **masculine** nationality with **le / l'**: le français, l'anglais, l'italien, le chinois, le japonais, le grec.
+
+Exceptions to learn:
+- Inde → **le hindi, le telugu, le tamoul, l'ourdou**...
+- États-Unis, Angleterre → **l'anglais**
+- Mexique → **l'espagnol**; Maroc → **l'arabe**, le français
+- Belgique, Suisse, Canada, Luxembourg → **le français** (and others)` },
+      { title: "Say where you're from", md: `- Je suis **indien / indienne**. (nationality)
+- Je viens **d'**Inde. Il vient **du** Canada. Elle vient **des** États-Unis.
+- J'habite **en** France, **à** Nice. (to / in: **en** f., **au** m., **aux** pl.)
+- Je parle **hindi**, **telugu** et **anglais**.` },
+      { title: "Language: with or without le?", md: `- **parler** + language: usually **no article**: Je parle français.
+- Other verbs: **le / l'**: J'apprends **le** français. J'aime **l'**anglais. Le français est difficile.
+` },
+      { title: "Watch out", md: `- Adjective = small letter: il est **i**ndien. Noun for the people = capital: **les Indiens**, **un Français**.
+- **C'est un Indien** (noun, capital) / **Il est indien** (adjective, small letter).
+- Nationality ≠ s'appeler: Nous **sommes** indiens (not "nous nous appelons indiens").
+- le Mexique and le Cambodge end in -e but are masculine.` }
+    ]
+  },
+  {
     id: "pronouns-adjectives",
     title: "Pronouns and adjectives",
     subtitle: "je / moi / me · possessives · agreement · nationalities",
